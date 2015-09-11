@@ -27,7 +27,6 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 ### toNumeric
 * This function transforms String value into Numeric. 
 * Example:
-    
      a = toNumeric(25);
 
 ### matchField
