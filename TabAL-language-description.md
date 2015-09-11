@@ -1,11 +1,13 @@
 # Variable definitions
 Variables in TabAL can be either String, Boolean or Numeric. There has to be one command per line. 
 Examples of variable definitions:
+    
     Numeric a;
     Numeric b = 15;
     String c;
     Boolean d = False;
     String e = "Hello World";
+
 Boolean variables can have values of True and False (note the capital letter). Numeric values are seen as floating point numbers. 
 
 # Loops and conditions
