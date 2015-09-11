@@ -45,8 +45,30 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
     `matchField("Content","Penicilin",""); //Does not look in affiliated Stubs, Headers and SuperRow`
 
 ### extractFromField
-* 
+* Similar method as matchField, just this one returns the matched String.
+* It can recursively follow recursiveRefField, until it is not defined or is empty. This is useful for tables with multiple layers of headers and/or stubs. 
+* To access the content of stubs, headers and super-rows, one can put "StubRef->Content" and the rule will look for the Content of referenced Stub in this case. Similar thing can be performed for Header and Super-Row.
+* If no recursiveRefField is given, the rule will perform only once.
+* Example:
+
+ `s = extractFromField("StubRef->Content","n=\d*","StubRef"); // Looks for a match also in affiliated Stubs.`
 
 ### matchFieldAdvanced
+* Similar to normal matchField in terms of method definition, just this method takes full annotation path inside XML document. This is useful if the annotation does not follow annotation proposed and created by TableAnnotator.
+* This method has one additional field which takes XML attribute. If attribute is left empty the method matches textual content of the XML tag (between opened and closed tag) 
+* Method definition:
 
+`Boolean matchFieldAdvanced(String FullAnnotationPath,String XMLAttribute, String regEx, String refField);`
+
+* We would explain this method on following example:
+
+`matchFieldAdvanced("Article->Tables->Table->Cells->Cell->Annotations->Annotation","Source","Word[a-z]*", "");`
+
+Method will in this example analyze Annotation tag, that is from the root of the document under `Article->Tables->Table->Cells->Cell->Annotations->Annotation`. It will look at all cells and all annotations witch satisfies this path. 
+ 
 ### extractFromFieldAdvnaced
+* Similar to normal extractFromFieldAdvnaced in terms of method definition, just this method takes full annotation path inside XML document. This is useful if the annotation does not follow annotation proposed and created by TableAnnotator.
+* This method returns String. 
+* Method definition
+
+`Boolean extractFromFieldAdvnaced(String FullAnnotationPath,String XMLAttribute, String regEx, String refField);`
