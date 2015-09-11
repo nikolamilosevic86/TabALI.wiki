@@ -40,8 +40,8 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 * If no recursiveRefField is given, the rule will perform only once.
 * Example:
 
-      matchField("StubRef->Content","n=\d*","StubRef"); // Looks for a match also in affiliated Stubs.
-      matchField("Content","Penicilin",""); //Does not look in affiliated Stubs, Headers and SuperRow
+`      matchField("StubRef->Content","n=\d*","StubRef"); // Looks for a match also in affiliated Stubs.`
+      `matchField("Content","Penicilin",""); //Does not look in affiliated Stubs, Headers and SuperRow`
 
 ### extractFromField
 * 
