@@ -11,7 +11,7 @@ Examples of variable definitions:
 Boolean variables can have values of True and False (note the capital letter). Numeric values are seen as floating point numbers. 
 
 # Loops and conditions
-TabAL supports Java-like _if_, _for _and _while _statements. This means that condition needs to be in brackets. However, all the commands, even when there is a single one, need to be surrounded by _{}_ symbol.
+TabAL supports Java-like *if*, *for* and *while* statements. This means that condition needs to be in brackets. However, all the commands, even when there is a single one, need to be surrounded by _{}_ symbol.
 
 # Operators
 + - plus operator sums 2 numeric values. If it is between two strings, it will concatenate them.
