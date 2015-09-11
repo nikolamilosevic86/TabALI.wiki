@@ -1,3 +1,7 @@
+# Introduction
+
+TabAL is procedural language for rule creation intended for information extraction, mainly from the tables in XML annotated documents. Interpreter will iterate through the documents and main annotation tags we defined by building [[TableAnnotator|https://github.com/nikolamilosevic86/TableAnnotator]]. These main tags include *Article*, *Table* and *Cell* tags. Basically, this means that it will check whether any defined rule matches anything defined under main Article tag (article title, abstract, etc.), each Table tag (captions, footer, table order) and each Cell (cell content, role, header, stub, etc.).   
+
 # Variable definitions
 Variables in TabAL can be either String, Boolean or Numeric. There has to be one command per line. 
 Examples of variable definitions:
@@ -20,3 +24,16 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 - * - only numeric values can be multiplied.
 
 # Built-in functions
+### toNumeric
+* This function transforms String value into Numeric. 
+* Example:
+    
+    a = toNumeric(25);
+
+### matchField
+
+### extractFromField
+
+### matchFieldAdvanced
+
+### extractFromFieldAdvnaced
