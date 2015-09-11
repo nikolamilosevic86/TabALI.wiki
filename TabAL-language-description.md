@@ -34,9 +34,16 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 * Definition of method is
 
 `Boolean matchField(String annotationField,String RegEx, String recursiveRefField)`
-* in a given annotation 
+* in a given annotation field, it matches given regular expression
+* It can recursively follow recursiveRefField, until it is not defined or is empty. This is useful for tables with multiple layers of headers and/or stubs. 
+* To access the content of stubs, headers and super-rows, one can put "StubRef->Content" and the rule will look for the Content of referenced Stub in this case. Similar thing can be performed for Header and Super-Row.
+* If no recursiveRefField is given, the rule will perform only once.
+* Example:
+`matchField("StubRef->Content","n=\d*","StubRef");` // Looks for a match also in affiliated Stubs.
+`matchField("Content","Penicilin","");` //Does not look in affiliated Stubs, Headers and SuperRow
 
 ### extractFromField
+* 
 
 ### matchFieldAdvanced
 
