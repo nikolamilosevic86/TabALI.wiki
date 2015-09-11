@@ -17,6 +17,6 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 - *+* - plus operator sums 2 numeric values. If it is between two strings, it will concatenate them.
 - *-* - minus symbol can be used only with numeric values.
 - */* - only numeric values can be divided.
-- *** - only numeric values can be multiplied.
+- * - only numeric values can be multiplied.
 
 # Built-in functions
