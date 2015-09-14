@@ -75,9 +75,11 @@ Method will in this example analyze Annotation tag, that is from the root of the
 
 #Defining rules
 In TabAL, we define a keyword @RULE, which defines one rule that will be applied on the document. The example of syntax is given here:
+```
     @RULE{
     if(matchField("StubRef->Content","n=\d*","StubRef"))
     s = extractFromField("StubRef->Content","n=\d*","StubRef");
     saveValue(s,"number of patients");
     }
     }
+```
