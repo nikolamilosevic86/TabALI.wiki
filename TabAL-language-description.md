@@ -29,6 +29,12 @@ TabAL supports Java-like *if*, *for* and *while* statements. This means that con
 * Example:
 
      `a = toNumeric(25);`
+### saveValue
+* Function saves extracted annotation to SQLite database together with its annotation
+* Arguments are the value that is saved and annotations in comma separated manner
+* Example:
+
+`saveValue(15,"BMI, paracetamol group, pain relief study");`
 
 ### matchField
 * Definition of method is
